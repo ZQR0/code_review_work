@@ -11,7 +11,6 @@ class CalculatorTest {
     void setCalculator() {
         calculator = new Calculator();
     }
-
     @Test
     void add() {
         assertEquals(11, calculator.add(4, 7));
